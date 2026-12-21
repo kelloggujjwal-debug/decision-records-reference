@@ -1,0 +1,69 @@
+{
+  "P2_rederivation": {
+    "trials": 2000,
+    "counterexamples": 0,
+    "decisions_using_model_score": 30
+  },
+  "P3_hiding": {
+    "trials": 1000,
+    "recovered_with_salts": 0,
+    "recovered_without_salts": 1000,
+    "candidate_space": 249
+  },
+  "P4_erasure": {
+    "trials": 1000,
+    "other_proofs_invalidated": 0,
+    "record_signature_failures": 0,
+    "rederivation_failures_when_erased_fact_off_path": 0,
+    "on_path_erasures_reported_as_erased": 1000,
+    "on_path_cases": 1000
+  },
+  "F4_deadline": {
+    "D=25ms": {
+      "expected_unknown_E[U]": 22.719,
+      "observed_mean_unknown": 22.706,
+      "allow_despite_consulted_unknown": 0
+    },
+    "D=50ms": {
+      "expected_unknown_E[U]": 4.055,
+      "observed_mean_unknown": 4.061,
+      "allow_despite_consulted_unknown": 0
+    },
+    "D=100ms": {
+      "expected_unknown_E[U]": 0.234,
+      "observed_mean_unknown": 0.233,
+      "allow_despite_consulted_unknown": 0
+    },
+    "attack_detection": {
+      "attack_starts_at_decision": 1000,
+      "alarm_at_decision": 1002,
+      "false_alarm_before_attack": false
+    }
+  },
+  "P5_gating": {
+    "actions": 20000,
+    "late_verdict_rate": 0.1,
+    "irreversible_effect_before_verdict": 0,
+    "irreversible_proceeded_after_deadline": 0,
+    "irreversible_held": 9929,
+    "irreversible_executed_after_allow": 3044,
+    "reversible_started_early": 10071,
+    "reversible_compensated": 7106
+  },
+  "P6_precedent": {
+    "index_size": 5000,
+    "queries": 300,
+    "differences_between_two_runs": 0,
+    "differences_with_index_in_different_order": 0,
+    "low_margin_cases_routed_to_person(kappa<0.5)": 213
+  },
+  "DP2_keys_and_anchors": {
+    "records": 500,
+    "old_records_verifying_after_rotation": 500,
+    "backdated_record_with_new_key_rejected": true,
+    "rewrite_attempts_before_last_anchor": 20,
+    "rewrites_detected_by_external_anchor": 20,
+    "rewrite_attempts_after_last_anchor_(undetectable_until_next_anchor)": 0,
+    "anchor_interval_records": 50
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "runs": 600,
+  "record_bytes_values": [
+    188
+  ],
+  "all_verified": true,
+  "all_rederived_same_verdict": true,
+  "verify_ms_range_medians": [
+    0.127,
+    0.341
+  ],
+  "rederive_ms_range_medians": [
+    0.0105,
+    0.0477
+  ],
+  "reexec_ms_max_median": 9.735,
+  "verdict_ms_at_2048_fields": [
+    8.917,
+    8.921,
+    9.715,
+    9.671
+  ],
+  "design_to_fair_storage_ratio_at_2048": [
+    1.506,
+    1.506,
+    1.506,
+    1.505
+  ],
+  "fits": {
+    "record_bytes_vs_fields": {
+      "slope": -2.1871848779116975e-17,
+      "ci95": [
+        -2.7814235593041824e-16,
+        2.766898148656949e-16
+      ]
+    },
+    "record_bytes_vs_transitions": {
+      "slope": 4.024068058296634e-18,
+      "ci95": [
+        -4.844591246718701e-18,
+        4.960441687226949e-18
+      ]
+    },
+    "verify_ms_vs_path_len": {
+      "slope": 0.01355478250000001,
+      "ci95": [
+        0.012820468711989394,
+        0.014314877594888612
+      ]
+    },
+    "verify_ms_vs_fields": {
+      "slope": 2.3723255675923046e-05,
+      "ci95": [
+        1.5053679102289944e-05,
+        3.2715088888400385e-05
+      ]
+    },
+    "verify_with_policy_hash_ms_vs_transitions": {
+      "slope": 0.00016764597883875575,
+      "ci95": [
+        0.00016482927960011323,
+        0.00017077038738187408
+      ]
+    },
+    "verdict_ms_vs_fields": {
+      "slope": 0.004662791722241517,
+      "ci95": [
+        0.004426860039055334,
+        0.004922210906665997
+      ]
+    },
+    "design_total_bytes_vs_fields": {
+      "slope": 181.3881474978993,
+      "ci95": [
+        181.38027760326148,
+        181.39481458081082
+      ]
+    },
+    "fair_baseline_bytes_vs_fields": {
+      "slope": 120.38795865327731,
+      "ci95": [
+        120.3799654639265,
+        120.39467483479653
+      ]
+    }
+  }
+}
